@@ -1,0 +1,9 @@
+{
+  "name": "ChartersMap",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/IlDottore2nd/ChartersMap",
+  "description": "A smooth minimap and route overlay for Lethal Company with personal view mode, map rotation, zoom controls, and NavMesh-based routing.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
